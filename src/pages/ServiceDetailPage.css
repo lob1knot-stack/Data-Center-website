@@ -1,0 +1,329 @@
+/* Service Detail Page */
+.service-detail-page {}
+
+/* Hero */
+.sd-hero {
+  padding: 140px 0 60px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.sd-hero-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.sd-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gray-500);
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 28px;
+  transition: color var(--transition-fast);
+}
+
+.sd-back:hover {
+  color: var(--red);
+}
+
+.sd-hero-inner { max-width: 800px; }
+
+.sd-title {
+  font-family: var(--font-main);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  color: var(--white);
+  margin-bottom: 16px;
+  line-height: 1.1;
+}
+
+.sd-subtitle {
+  font-size: 1.05rem;
+  color: var(--gray-400);
+  line-height: 1.75;
+  max-width: 620px;
+  margin-bottom: 32px;
+}
+
+.sd-price-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.sd-price {
+  font-family: var(--font-main);
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--red);
+  background: var(--red-light);
+  border: 1px solid rgba(37,99,235,0.25);
+  padding: 10px 24px;
+  border-radius: var(--radius-full);
+}
+
+/* Content Layout */
+.sd-content {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 48px;
+  padding: 60px 0 80px;
+  align-items: start;
+}
+
+/* Sections */
+.sd-section {
+  margin-bottom: 52px;
+}
+
+.sd-section:last-child {
+  margin-bottom: 0;
+}
+
+.sd-section-title {
+  font-family: var(--font-main);
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+  position: relative;
+}
+
+.sd-section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -1px; left: 0;
+  width: 60px; height: 2px;
+  background: var(--red);
+}
+
+/* Features Grid */
+.sd-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.sd-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  color: var(--gray-300);
+  line-height: 1.5;
+  transition: all var(--transition-fast);
+}
+
+.sd-feature:hover {
+  border-color: rgba(37,99,235,0.25);
+  background: var(--red-light);
+}
+
+.sd-check {
+  color: var(--red);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* Specs Table */
+.sd-specs-table {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.sd-spec-row {
+  display: flex;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border-color);
+  transition: background var(--transition-fast);
+}
+
+.sd-spec-row:last-child {
+  border-bottom: none;
+}
+
+.sd-spec-row:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+.sd-spec-label {
+  flex: 0 0 40%;
+  font-size: 0.88rem;
+  color: var(--gray-500);
+  font-weight: 500;
+}
+
+.sd-spec-value {
+  flex: 1;
+  font-size: 0.95rem;
+  color: var(--white);
+  font-weight: 600;
+  font-family: var(--font-main);
+}
+
+/* FAQ */
+.sd-faqs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  overflow: hidden;
+}
+
+.faq-item:hover {
+  border-color: rgba(37,99,235,0.3);
+}
+
+.faq-item--open {
+  border-color: rgba(37,99,235,0.3);
+  background: var(--red-light);
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--white);
+  gap: 16px;
+}
+
+.faq-question svg {
+  flex-shrink: 0;
+  color: var(--red);
+}
+
+.faq-answer {
+  padding: 0 20px 18px;
+  font-size: 0.88rem;
+  color: var(--gray-400);
+  line-height: 1.75;
+  border-top: 1px solid rgba(37,99,235,0.15);
+  padding-top: 12px;
+}
+
+/* Sidebar */
+.sd-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 100px;
+}
+
+.sd-cta-card {
+  background: var(--bg-secondary);
+  border: 1px solid rgba(37,99,235,0.25);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  position: relative;
+  overflow: hidden;
+}
+
+.sd-cta-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--red), transparent);
+}
+
+.sd-cta-title {
+  font-family: var(--font-main);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 10px;
+}
+
+.sd-cta-desc {
+  font-size: 0.85rem;
+  color: var(--gray-500);
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+
+.sd-cta-note {
+  margin-top: 16px;
+  font-size: 0.78rem;
+  color: var(--gray-600);
+  line-height: 2;
+}
+
+/* Next Service */
+.sd-next-service {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sd-ns-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--gray-600);
+  font-weight: 600;
+}
+
+.sd-ns-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-fast);
+}
+
+.sd-ns-card:hover {
+  border-color: rgba(37,99,235,0.3);
+  background: var(--red-light);
+}
+
+.sd-ns-title {
+  flex: 1;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--white);
+}
+
+.sd-ns-price {
+  font-size: 0.8rem;
+  color: var(--red);
+  font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .sd-content { grid-template-columns: 1fr; }
+  .sd-sidebar { position: static; }
+}
+
+@media (max-width: 768px) {
+  .sd-features-grid { grid-template-columns: 1fr; }
+  .sd-price-row { flex-direction: column; align-items: flex-start; }
+}

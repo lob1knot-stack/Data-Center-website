@@ -1,0 +1,155 @@
+/* Benefits Page */
+.benefit-category {
+  padding: 64px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.benefit-category:last-of-type {
+  border-bottom: none;
+}
+
+.bc-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.bc-category-badge {
+  padding: 6px 16px;
+  border-radius: var(--radius-full);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 1px solid;
+  white-space: nowrap;
+}
+
+.bc-title {
+  font-family: var(--font-main);
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--white);
+  flex: 1;
+}
+
+.bc-stats {
+  display: flex;
+  gap: 32px;
+}
+
+.bc-stat-val {
+  font-family: var(--font-main);
+  font-size: 1.6rem;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.bc-stat-label {
+  font-size: 0.75rem;
+  color: var(--gray-500);
+}
+
+.bc-items {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.bc-item {
+  position: relative;
+  overflow: hidden;
+  padding: 28px;
+}
+
+.bc-item-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.bc-item-title {
+  font-family: var(--font-main);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.3;
+}
+
+.bc-item-desc {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+  line-height: 1.75;
+}
+
+.bc-item-line {
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 100%; height: 2px;
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.bc-item:hover .bc-item-line { opacity: 1; }
+
+/* Certifications */
+.certifications-section {
+  padding: 64px 0;
+}
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.cert-card {
+  text-align: center;
+  padding: 36px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.cert-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(74, 222, 128, 0.1);
+  border: 2px solid rgba(74, 222, 128, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: var(--red);
+  font-weight: 900;
+}
+
+.cert-name {
+  font-family: var(--font-main);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--white);
+}
+
+.cert-desc {
+  font-size: 0.82rem;
+  color: var(--gray-500);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .bc-items { grid-template-columns: 1fr 1fr; }
+  .certs-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .bc-header { flex-direction: column; align-items: flex-start; }
+  .bc-items { grid-template-columns: 1fr; }
+  .certs-grid { grid-template-columns: repeat(2, 1fr); }
+}
