@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Data-Center-website/static/css/main.e3506af0.css",
+    "main.js": "/Data-Center-website/static/js/main.77935c14.js",
+    "index.html": "/Data-Center-website/index.html",
+    "main.e3506af0.css.map": "/Data-Center-website/static/css/main.e3506af0.css.map",
+    "main.77935c14.js.map": "/Data-Center-website/static/js/main.77935c14.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e3506af0.css",
+    "static/js/main.77935c14.js"
+  ]
+}
